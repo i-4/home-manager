@@ -19,6 +19,10 @@
   # environment.
   home.packages = with pkgs; [
     nixfmt
+    git
+    neovim
+    tmux
+    zsh
   ];
 
   # Home Manager is pretty good at managing dotfiles. The primary way to manage
