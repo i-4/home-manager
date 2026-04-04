@@ -62,4 +62,8 @@
 
   # Let Home Manager install and manage itself.
   programs.home-manager.enable = true;
+  programs.git.settings.user = {
+    name = "issei.hirai";
+    email = "issei4869hirai@gmail.com";
+  };
 }
